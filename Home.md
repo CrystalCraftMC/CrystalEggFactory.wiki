@@ -15,8 +15,8 @@ This Wiki is a work in-progress. As more information becomes available, we will 
    the idea of their players changing spawners. Some think this new 1.8 feature of changing spawners with
    spawn eggs is too overpowered, too anti-vanilla; using this plugin is a counter-measure to that feature.
 </p><hr />
-<h2>Wait, You Mean Normal Spawn Eggs Still Change Spawners?</h2><br />
-<p>Yes, this plugin was originally created with the intention of not nerfing already-existing
+<h2>Do 'Normal' Spawn Eggs Still Change Spawners?</h2><br />
+<p>Yes and no, this plugin was originally created with the intention of not nerfing already-existing
    spawn-eggs, however that isn't to say you can't ban them all if you wanted too. This can be
    done by CrystalEggFactory's Egg-Ban function, by either specifying a specific world (world being
    overworld / end / nether) to ban all spawn-eggs in, or by specifying a pair of x/z coordinates
