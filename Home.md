@@ -23,10 +23,10 @@ change spawners.</a>
    done by CrystalEggFactory's Egg-Ban function, by either specifying a specific world (world being
    overworld / end / nether) to ban all spawn-eggs in, or by specifying a pair of x/z coordinates
    in a specific world to ban all spawn-eggs in.  With the ability to either ban both new & old eggs, 
-   or only ban the new eggs, this plugin provides complete freedom. <br />
-   <b>So How Does The Plugin Tell The Difference Between Normal Spawn Eggs, And Nerfed Spawn Eggs?</b><br />
+   or only ban the new eggs, this plugin provides complete freedom. <br /></p>
+   <b><p>So How Does The Plugin Tell The Difference Between Normal Spawn Eggs, And Nerfed Spawn Eggs?</p></b>
    <pre>     The nerfed spawn eggs are distinctly marked by having an enchantment on them. </pre>
-</p><hr />
+<hr />
 <h2>CrystalEggFactory Commands &amp; A How-To</h2><br />
 <p><ol type="I">
    <li>/egg &lt;mob-type&gt; &lt;amount&gt;
