@@ -8,6 +8,9 @@ This Wiki is a work in-progress. As more information becomes available, we will 
 <h2>What Is CrystalEggFactory?</h2><br />
 <p>CrystalEggFactory is an open-source plugin designed to grant ops(by default) the ability
    to create spawn eggs that do <em>not</em> have the ability to change spawners. <i>(A Minecraft 1.8 Feature)</i>
+   <br />
+   By default, normal spawn eggs (from creative mode) <strong>will</strong> have the ability to change
+   spawners, it is only the eggs spawned in from this plugin that will not have the ability to change spawners.
 </p><hr />
 <h2>Why Create Such A Plugin?</h2><br />
 <p>This plugin is particularly helpful for 1.8 <a href="http://www.minecraftforum.net/forums/minecraft-discussion/discussion/133091-what-does-vanilla-mean" target="_blank">semi-vanilla</a>
