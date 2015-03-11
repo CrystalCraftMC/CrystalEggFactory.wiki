@@ -12,8 +12,8 @@ This Wiki is a work in-progress. As more information becomes available, we will 
 change spawners.</a>
 </p><hr />
 <h1>Why Create Such A Plugin?</h1><br />
-<p>This plugin is particularly helpful for <a href="http://www.minecraftforum.net/forums/minecraft-discussion/discussion/133091-what-does-vanilla-mean" target="_blank">semi-vanilla</a>
-   1.8 or newer Minecraft servers that like the idea of giving their players spawn eggs, but don't like
+<p>This plugin is particularly helpful for 1.8 <a href="http://www.minecraftforum.net/forums/minecraft-discussion/discussion/133091-what-does-vanilla-mean" target="_blank">semi-vanilla</a>
+   Minecraft servers that like the idea of giving their players spawn eggs, but don't like
    the idea of their players changing spawners. Some think this new 1.8 feature of changing spawners with
    spawn eggs is too overpowered, too anti-vanilla; using this plugin is a counter-measure to that feature.
 </p><hr />
