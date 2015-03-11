@@ -6,7 +6,7 @@ This Wiki is a work in-progress. As more information becomes available, we will 
 
 <hr />
 <h2>What Is CrystalEggFactory?</h2><br />
-<p>CrystalEggFactory is an open-source plugin designed to grant ops the ability
+<p>CrystalEggFactory is an open-source plugin designed to grant ops(by default) the ability
    to create spawn eggs that do <em>not</em> have the ability to 
 <a href="" target="_blank">
 change spawners.</a>
