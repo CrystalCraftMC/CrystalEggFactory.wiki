@@ -5,19 +5,19 @@
 This Wiki is a work in-progress. As more information becomes available, we will update this main page as a directory to the rest of the wiki pages!
 
 <hr />
-<h1>What Is CrystalEggFactory?</h1><br />
+<h2>What Is CrystalEggFactory?</h2><br />
 <p>CrystalEggFactory is an open-source plugin designed to grant ops the ability
    to create spawn eggs that do <em>not</em> have the ability to 
 <a href="" target="_blank">
 change spawners.</a>
 </p><hr />
-<h1>Why Create Such A Plugin?</h1><br />
+<h2>Why Create Such A Plugin?</h2><br />
 <p>This plugin is particularly helpful for 1.8 <a href="http://www.minecraftforum.net/forums/minecraft-discussion/discussion/133091-what-does-vanilla-mean" target="_blank">semi-vanilla</a>
    Minecraft servers that like the idea of giving their players spawn eggs, but don't like
    the idea of their players changing spawners. Some think this new 1.8 feature of changing spawners with
    spawn eggs is too overpowered, too anti-vanilla; using this plugin is a counter-measure to that feature.
 </p><hr />
-<h1>Wait, You Mean Normal Spawn Eggs Still Change Spawners?</h1><br />
+<h2>Wait, You Mean Normal Spawn Eggs Still Change Spawners?</h2><br />
 <p>Yes, this plugin was originally created with the intention of not nerfing already-existing
    spawn-eggs, however that isn't to say you can't ban them all if you wanted too. This can be
    done by CrystalEggFactory's Egg-Ban function, by either specifying a specific world (world being
@@ -25,9 +25,9 @@ change spawners.</a>
    in a specific world to ban all spawn-eggs in.  With the ability to either ban both new & old eggs, 
    or only ban the new eggs, this plugin provides complete freedom. <br />
    <b>So How Does The Plugin Tell The Difference Between Normal Spawn Eggs, And Nerfed Spawn Eggs?</b><br />
-   <pre>      </pre>The nerfed spawn eggs are distinctly marked by having an enchantment on them.
+   <pre>     The nerfed spawn eggs are distinctly marked by having an enchantment on them. </pre>
 </p><hr />
-<h1>CrystalEggFactory Commands &amp; A How-To</h1><br />
+<h2>CrystalEggFactory Commands &amp; A How-To</h2><br />
 <p><ol type="I">
    <li>/egg &lt;mob-type&gt; &lt;amount&gt;
       <ul>
@@ -39,7 +39,7 @@ change spawners.</a>
          <li>Displays a list of all the spawn eggs, and the many mob-type attribute aliases they each contain</li>
       </ul>
    </li>
-   <li>/eggbanworld &lt;<h3>world-type: </h3>overworld / nether / end&gt; &lt;true / false&gt;
+   <li>/eggbanworld &lt;<b>world-type: </b>overworld / nether / end&gt; &lt;true / false&gt;
       <ul>
          <li>Disable or enable the use of all spawn eggs (by non-ops) in a specified world</li>
       </ul>
@@ -66,12 +66,12 @@ change spawners.</a>
 </ol>
 </p>
 <br />
-<h1>Permissions</h1>
+<h2>Permissions</h2>
 <p>By default, all commands listed in this plugin are only accessible by operators.  Operators
 are also able to use any spawn egg to change spawners, and are not subject to egg-banned worlds or regions. 
 This default option can be changed in the <a href="https://github.com/CrystalCraftMC/CrystalEggFactory/blob/master/src/main/resources/plugin.yml" target="_blank">plugin.yml</a>.
 </p><hr />
-<h1>Credits</h1><br />
+<h2>Credits</h2><br />
 <dl>
    <dt>Project Developers</dt>
       <dd><a href="http://www.spigotmc.org/members/wood.48257/" target="_blank">Alex Woodward</a> 
