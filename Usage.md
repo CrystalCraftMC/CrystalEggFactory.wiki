@@ -15,3 +15,20 @@
 1. **/eggbanlist**
     * Shows whether spawn-eggs are currently banned or not banned in the overworld, nether, and end
     * Continues to display all currently banned areas, displaying the corresponding ID_Names, world, and pair of x/z coordinates
+1. **/eggnerfall <_true|false_>**
+    * If true, no eggs will be able to change spawners  
+    * If false, it will only be CrystalEggs that can't change spawners.
+1. **/eggperms <_player_name_> <_perm_type_> <_true|false_>**
+    * Gives the player with the specified name certain permissions - or takes them away 
+    * Note this command is case sensitive
+1. **/eggperms <_player_name_>**
+    * Checks what CrystalEggFactory permissions the said player has
+    * Note this command is case sensitive
+1. **/eggperms**
+    * Lists all players with special CrystalEggFactory permissions and what permissions they have
+    * Note this command is case sensitive
+1. **/eggpermremove <_player_name_>**
+    * Removes all special permissions from the specified player
+    * Note this command is case sensitive
+1. **/eggpermslist**
+    * Lists all possible values of the <_perm_type_> argument in /eggperms, and what exactly it gives permission for
