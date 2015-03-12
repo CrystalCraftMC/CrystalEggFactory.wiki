@@ -13,7 +13,7 @@ This Wiki is a work in-progress. As more information becomes available, we will 
 ***
 
 ## What is CrystalEggFactory?
-CrystalEggFactory is an open-source plugin designed to grant ops (_by default_) the ability to create spawn eggs that do **not** have the ability to change spawners (a feature implemented in Minecraft 1.8).
+CrystalEggFactory is an open-source, Spigot plugin designed to grant ops (_by default_) the ability to create spawn eggs that do **not** have the ability to change spawners (a feature implemented in Minecraft 1.8).
 
 By default, normal spawn eggs (from creative mode) **will** have the ability to change spawners, so it is only the eggs spawned from this plugin that will not have the ability to change spawner type.
 
