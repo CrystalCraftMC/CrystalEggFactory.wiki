@@ -1,4 +1,4 @@
-# Welcome to the CrystalEggFactory wiki!
+# CrystalEggFactory wiki!
 
 This Wiki is a work in-progress. As more information becomes available, we will update this main page as a directory to the rest of the wiki pages!
 
@@ -27,7 +27,7 @@ Yes and no: this plugin was originally created with the intention of not nerfing
 The nerfed spawn eggs are distinctly marked by having an enchantment on them.
 
 ## Commands / Usage
-[See the Usage wiki page](https://github.com/CrystalCraftMC/CrystalEggFactory/wiki/Usage)
+_[See the Usage wiki page](https://github.com/CrystalCraftMC/CrystalEggFactory/wiki/Usage)_
 
 ## Permissions
 _[See the Permissions wiki page](https://github.com/CrystalCraftMC/CrystalEggFactory/wiki/Permissions)_
@@ -39,6 +39,6 @@ _[See the Permissions wiki page](https://github.com/CrystalCraftMC/CrystalEggFac
 1. [Justin W. Flory](http://www.spigotmc.org/members/jflory7.5099/) (_aka jflory7_)
 
 ### Project Support
-The fantastic community of [CrystalCraftMC](http://crystalcraftmc.com) for helping inspire, and give suggestion to this project.
+The fantastic community of [CrystalCraftMC](http://crystalcraftmc.com) for helping inspire and give suggestions to this project.
 
 ## [Fork us on GitHub!](https://github.com/CrystalCraftMC/CrystalEggFactory)
