@@ -4,7 +4,7 @@
     * Places the specified amount of the specified mob-type spawn-egg in your inventory
 1. **/egglist**
     * Displays a list of all the spawn eggs, and the many mob-type attribute aliases they each contain
-1. **/eggbanworld <_overworld|nether|end_> <_true|false_>
+1. **/eggbanworld <_overworld|nether|end_> <_true|false_>**
     *  Disable or enable the use of all spawn eggs (by non-ops) in a specified world
 1. **/eggban <_x1_> <_z1_> <_x2_> <_z2_> <_ID_Name_>**
     * Bans the use of all spawn-eggs between (x1, z1) through (x2, z2)
