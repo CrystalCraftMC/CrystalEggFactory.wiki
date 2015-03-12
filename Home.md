@@ -1,14 +1,16 @@
 # Welcome to the CrystalEggFactory wiki!
 
-***
-
 This Wiki is a work in-progress. As more information becomes available, we will update this main page as a directory to the rest of the wiki pages!
 
-**Wiki Directory**
+***
+
+## Wiki Directory
 1. [Home](https://github.com/CrystalCraftMC/CrystalEggFactory/wiki)
 1. [Configuration](https://github.com/CrystalCraftMC/CrystalEggFactory/wiki/Configuration)
 1. [Permissions](https://github.com/CrystalCraftMC/CrystalEggFactory/wiki/Permissions)
 1. [Usage](https://github.com/CrystalCraftMC/CrystalEggFactory/wiki/Usage)
+
+***
 
 ## What is CrystalEggFactory?
 CrystalEggFactory is an open-source plugin designed to grant ops (_by default_) the ability to create spawn eggs that do **not** have the ability to change spawners (a feature implemented in Minecraft 1.8).
