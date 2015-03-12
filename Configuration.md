@@ -1,3 +1,3 @@
 # Configuration
 
-This page will document how to configure the plugin for a server administrator.
+The plugin configures itself.  While the plugin does use fileIO, all of the config changes are made via in-game commands.  The plugin generates two files in the server folder- one is "eggbanareas.ser" which saves the data of world/id_name/coords where the use of spawn eggs are banned.  The other file is "eggbanworld.txt" which saves the data regarding whether spawn egg use is banned in the nether/world/end and whether only CrystalEggs are nerfed for changing spawners(<-- default), or if all eggs are nerfed for changing spawners.
