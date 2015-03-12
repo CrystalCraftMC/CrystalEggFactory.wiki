@@ -13,5 +13,5 @@
 1. **/eggunban <_ID_Name_>**
     * Will remove the banned area that shares the specified ID_Name
 1. **/eggbanlist**
-    * Shows whether spawn-eggs are currently banned or not banned in the overworld, nether, and end</li>
+    * Shows whether spawn-eggs are currently banned or not banned in the overworld, nether, and end
     * Continues to display all currently banned areas, displaying the corresponding ID_Names, world, and pair of x/z coordinates
