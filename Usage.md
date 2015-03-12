@@ -32,3 +32,6 @@
     * Note this command is case sensitive
 1. **/eggpermslist**
     * Lists all possible values of the <_perm_type_> argument in /eggperms, and what exactly it gives permission for
+
+
+To learn more about permissions, visit the [permissions page] (https://github.com/CrystalCraftMC/CrystalEggFactory/wiki/Permissions)
