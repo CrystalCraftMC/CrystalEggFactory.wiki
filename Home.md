@@ -13,18 +13,18 @@ This Wiki is a work in-progress. As more information becomes available, we will 
 ***
 
 ## What is CrystalEggFactory?
-CrystalEggFactory is an open-source, Spigot plugin designed to grant ops (_by default_) the ability to create spawn eggs that do **not** have the ability to change spawners (a feature implemented in Minecraft 1.8).
+CrystalEggFactory is an open-source, Spigot plugin designed to grant ops (_by default - can be configured_) the ability to create spawn eggs that do **not** have the ability to change spawners (a feature implemented in Minecraft 1.8).  They also have the ability to ban eggs in certain areas, decide to nerf all eggs or just CrystalEggs, and customize specific permissions.
 
-By default, normal spawn eggs (from creative mode) **will** have the ability to change spawners, so it is only the eggs spawned from this plugin that will not have the ability to change spawner type.
+By default, normal spawn eggs (from creative mode) **will** have the ability to change spawners.
 
 ## Why create such a plugin?
 This plugin is particularly helpful for 1.8 [semi-vanilla](http://www.minecraftforum.net/forums/minecraft-discussion/discussion/133091-what-does-vanilla-mean) Minecraft servers that like the idea of giving their players spawn eggs, but don't like the idea of their players changing spawners. Some think this new 1.8 feature of changing spawners with spawn eggs is too overpowered, too anti-vanilla; using this plugin is a counter-measure to that feature.
 
 ## Do '_normal_' spawn eggs still change spawners?
-Yes and no: this plugin was originally created with the intention of not nerfing already-existing spawn-eggs, however that isn't to say you can't ban them all if you wanted too. This can be done by CrystalEggFactory's Egg-Ban function, by either specifying a specific world (world being overworld / end / nether) to ban all spawn-eggs in, or by specifying a pair of x/z coordinates in a specific world to ban all spawn-eggs in.  With the ability to either ban all eggs, or just keep CrystalEggs from working on spawners, the choice is yours.
+By default, yes- however you may configure this by using the /eggnerfall command. If you'd like to ban spawn eggs in a set area, this can be done by CrystalEggFactory's Egg-Ban function.  You may specify a specific world (world being overworld / end / nether) to ban all spawn-eggs in, or specify a pair of x/z coordinates in a specific world to ban all spawn-eggs in.
 
 ### How does it tell the difference between normal spawn eggs and nerfed spawn eggs?
-The nerfed spawn eggs are distinctly marked by having an enchantment on them.
+The nerfed spawn eggs are distinctly marked by having an enchantment on them.  Note that all spawn eggs can be nerfed via the /eggnerfall <_true|false_> command.
 
 ## Commands / Usage
 _[See the Usage wiki page](https://github.com/CrystalCraftMC/CrystalEggFactory/wiki/Usage)_
