@@ -40,6 +40,9 @@ _[See the Permissions wiki page](https://github.com/CrystalCraftMC/CrystalEggFac
 1. Ivan Frasure (_aka Jacc734_)
 1. [Justin W. Flory](http://www.spigotmc.org/members/jflory7.5099/) (_aka jflory7_)
 
+### Project Artist
+1. staroki
+
 ### Project Support
 The fantastic community of [CrystalCraftMC](http://crystalcraftmc.com) for helping inspire and give suggestions to this project.
 
