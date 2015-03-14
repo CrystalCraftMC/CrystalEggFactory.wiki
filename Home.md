@@ -1,5 +1,7 @@
 # CrystalEggFactory wiki!
 
+![Egg](http://i.imgur.com/W2sRUDB.jpg)
+
 This Wiki is a work in-progress. As more information becomes available, we will update this main page as a directory to the rest of the wiki pages!
 
 ***
