@@ -20,7 +20,7 @@ CrystalEggFactory is an open-source, Spigot plugin designed to grant ops (_by de
 By default, normal spawn eggs (from creative mode) **will** have the ability to change spawners.
 
 ## Why create such a plugin?
-This plugin is particularly helpful for 1.8 [semi-vanilla](http://www.minecraftforum.net/forums/minecraft-discussion/discussion/133091-what-does-vanilla-mean) Minecraft servers that like the idea of giving their players spawn eggs, but don't like the idea of their players changing spawners. Some think this new 1.8 feature of changing spawners with spawn eggs is too overpowered, too anti-vanilla; using this plugin is a counter-measure to that feature.
+This plugin is particularly helpful for 1.8 [semi-vanilla](http://www.minecraftforum.net/forums/minecraft-discussion/discussion/133091-what-does-vanilla-mean) Minecraft servers that like the idea of giving their players spawn eggs, but don't like the idea of their players changing spawners. Some do not like the 1.8 feature of changing spawners with spawn eggs; which is why we made CrystalEggFactory.
 
 ## Do '_normal_' spawn eggs still change spawners?
 By default, yes- however you may configure this by using the /eggnerfall command. If you'd like to ban spawn eggs in a set area, this can be done by CrystalEggFactory's Egg-Ban function.  You may specify a specific world (world being overworld / end / nether) to ban all spawn-eggs in, or specify a pair of x/z coordinates in a specific world to ban all spawn-eggs in.
